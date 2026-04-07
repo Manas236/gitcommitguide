@@ -1,0 +1,43 @@
+{
+  "version": 5,
+  "files": {
+    "cli.py": {
+      "status": "skipped",
+      "attempts": 0,
+      "last_error": null,
+      "failures": 2
+    },
+    "config.py": {
+      "status": "completed",
+      "attempts": 0,
+      "last_error": null,
+      "failures": 1
+    },
+    "commit_service.py": {
+      "status": "skipped",
+      "attempts": 0,
+      "last_error": null,
+      "failures": 2
+    },
+    "git_hooks.py": {
+      "name": "git_hooks.py",
+      "module": "core",
+      "status": "skipped",
+      "dependencies": [
+        "config.py",
+        "commit_service.py"
+      ],
+      "failures": 2
+    },
+    "template_manager.py": {
+      "name": "template_manager.py",
+      "module": "core",
+      "status": "skipped",
+      "dependencies": [
+        "config.py"
+      ],
+      "failures": 1
+    }
+  },
+  "last_updated": "2026-04-07T13:30:00.229522"
+}
